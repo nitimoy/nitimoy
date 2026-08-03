@@ -1,222 +1,191 @@
 <div align="center">
 
-# Nitimoy Mondal
+<br>
 
-### Turning ambitious ideas into production-ready software.
+# NITIMOY
 
-*"I don't just write code—I build software that transforms ideas into products. VS Code is my canvas, the terminal is my workshop, and every project is an opportunity to solve a real-world problem."*
+### Building software that transforms ambitious ideas into products.
 
 <br>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=4F8CFF&center=true&vCenter=true&width=900&lines=AI+Systems+Engineer;Full-Stack+Product+Builder;Production+LLM+Applications;Backend+Architecture+%7C+AI+Infrastructure;Building+Products+People+Actually+Use)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1400&color=4F8CFF&center=true&vCenter=true&width=800&lines=I+build+AI+systems.;I+build+backend+infrastructure.;I+build+enterprise+platforms.;The+technology+changes.+The+mission+doesn't." />
 
-<p>
+<br><br>
 
-<a href="https://github.com/nitimoy">
-<img src="https://img.shields.io/badge/GitHub-nitimoy-181717?style=for-the-badge&logo=github"/>
+<a href="https://github.com/nitimoy"><img src="https://img.shields.io/badge/GitHub-nitimoy-181717?style=for-the-badge&logo=github"/></a>
+<a href="https://linkedin.com/in/nitimoy"><img src="https://img.shields.io/badge/LinkedIn-Nitimoy_Mondal-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+<a href="mailto:nitimoy@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=nitimoy&style=for-the-badge"/>
-
-</p>
+<br><br>
 
 </div>
 
----
-
-# Philosophy
-
-I believe software engineering is closer to craftsmanship than coding.
-
-Every project starts with someone's idea.
-
-My job is to understand it, design it, build it, deploy it, and refine it until it becomes a product people can actually use.
-
-I enjoy solving difficult engineering problems—from AI infrastructure and backend systems to developer experience and production deployment.
-
----
-
-# What I Build
-
-Instead of collecting frameworks, I build products.
-
-🧠 AI Systems
-
-Production LLM applications, RAG pipelines, multi-agent workflows, AI automation.
-
-⚙ Backend Engineering
-
-FastAPI, scalable APIs, authentication, asynchronous systems, databases.
-
-🏗 Product Engineering
-
-Taking products from architecture to deployment.
-
-🚀 AI Infrastructure
-
-Docker, cloud deployment, CI/CD, vector databases, inference pipelines.
-
----
-
-# Engineering Principles
-
-• Build products, not demos.
-
-• Reliability beats cleverness.
-
-• Architecture matters more than frameworks.
-
-• AI should improve software—not replace engineering.
-
-• Good systems are understandable.
-
----
-
-# Featured Projects
-
-## EduTutor
-
-Compiler-first educational intelligence platform.
-
-Unlike traditional educational chatbots, EduTutor compiles textbooks into structured educational knowledge before retrieval—creating explainable tutoring instead of simple semantic search.
-
-Python • FastAPI • Next.js • Qdrant • OpenAI • LiteLLM
-
----
-
-## Healthcare AI
-
-Production healthcare assistant with deterministic safety guardrails.
-
-Features:
-
-• Voice interface
-
-• Evidence-first RAG
-
-• Streaming responses
-
-• Medical safety interception
-
-• Docker deployment
-
----
-
-## Voyager AI
-
-AI-powered travel planning platform that transforms natural conversations into complete itineraries.
-
----
-
-## AI Registrar
-
-Enterprise knowledge platform for universities.
-
-Document intelligence
-
-Regulatory search
-
-Reminder workflows
-
-Semantic retrieval
-
----
-
-## Digital Asset Management Platform
-
-Enterprise desktop + web platform for institutional infrastructure management.
-
----
-
-# Current Interests
-
-• Production AI
-
-• AI Infrastructure
-
-• Product Engineering
-
-• Backend Systems
-
-• Distributed Architecture
-
-• AI Agents
-
-• Developer Experience
-
----
-
-# Tech I Use
-
-Languages
-
-Python
-
-TypeScript
-
-JavaScript
-
-SQL
-
-Frameworks
-
-FastAPI
-
-Next.js
-
-React
-
-Flask
-
-AI
-
-OpenAI
-
-LangGraph
-
-LangChain
-
-Qdrant
-
-ChromaDB
-
-Redis
-
-PostgreSQL
-
-Infrastructure
-
-Docker
-
-Linux
-
-GitHub Actions
-
-AWS
-
-DigitalOcean
-
----
-
-# GitHub Statistics
+<br>
 
 <div align="center">
 
-(keep your stats)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+**"I don't just write code.**
+**VS Code is my canvas.**
+**The terminal is my workshop.**
+**Every repository here is another finished piece of craftsmanship."**
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 </div>
 
----
+<br><br>
 
-# Beyond Code
+## Things I've Built
 
-Outside of writing software, I enjoy thinking about system architecture, developer tooling, product design, and how AI can augment—not replace—great engineering.
+<br>
 
----
+```
+═══════════════════════════════════════════════
+
+  EDUTUTOR
+  Compiler-first educational intelligence.
+
+  Not another chatbot.
+  A completely different way of teaching.
+
+  ───────────────────────────────────────────
+
+     Compiler → Knowledge → Retrieval → Tutor Brain → Student
+
+═══════════════════════════════════════════════
+```
+
+`Python` `FastAPI` `Next.js` `Qdrant` `LiteLLM` <a href="https://github.com/nitimoy/EduTutor">→ Repository</a>
+
+<br>
+
+```
+═══════════════════════════════════════════════
+
+  HEALTHCARE AI
+  Safety before Intelligence.
+
+  ───────────────────────────────────────────
+
+     Voice → Guardrails → Retrieval → LLM → Evidence → User
+
+═══════════════════════════════════════════════
+```
+
+`Python` `Streamlit` `ChromaDB` `Llama 3.1` `BGE-M3` <a href="https://github.com/nitimoy/Healthcare-AI-Chatbot">→ Repository</a>
+
+<br>
+
+```
+═══════════════════════════════════════════════
+
+  VOYAGER AI
+  Conversation in. Complete itinerary out.
+
+  ───────────────────────────────────────────
+
+     Conversation → Planner → Agents → Search → Itinerary
+
+═══════════════════════════════════════════════
+```
+
+`Python` `LangGraph` `FastAPI` `ChromaDB` `Render`
+
+<br>
+
+```
+═══════════════════════════════════════════════
+
+  AI REGISTRAR
+  Institutional knowledge, made searchable.
+
+  ───────────────────────────────────────────
+
+     Documents → OCR → Semantic Index → Retrieval → Answer
+
+═══════════════════════════════════════════════
+```
+
+`Python` `RAG` `OCR Pipeline` `Semantic Search`
+
+<br>
+
+```
+═══════════════════════════════════════════════
+
+  DIGITAL ASSET MANAGEMENT
+  Institutional devices, telemetry, and lifecycle — unified.
+
+  ───────────────────────────────────────────
+
+     Agent → Telemetry → Audit Log → Ticketing → Dashboard
+
+═══════════════════════════════════════════════
+```
+
+`Electron` `FastAPI` `Real-time Telemetry`
+
+<br><br>
+
+## Engineering Philosophy
+
+<br>
+
+I believe software engineering is a craft.
+
+Every product begins as someone's imagination — a problem waiting to be solved.
+
+I don't collect technologies or chase trends. I understand problems deeply, design systems thoughtfully, and build software people can rely on.
+
+**Turn complexity into simplicity.**
+**Turn ideas into products.**
+**Build software that matters.**
+
+<br><br>
+
+## Current Mission
+
+<br>
+
+```
+▣  Production AI Applications
+▣  Agentic Workflows
+▣  Enterprise Knowledge Systems
+▣  AI Infrastructure
+▣  Backend Platforms
+```
+
+I work where software engineering meets artificial intelligence — building systems reliable enough for production and flexible enough to evolve.
+
+Right now, that means designing products where AI is core architecture, not a bolted-on feature.
+
+<br><br>
+
+## Stats
+
+<br>
 
 <div align="center">
 
-### "Ideas are cheap. Building them well is the real craft."
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nitimoy&show_icons=true&hide_border=true&theme=tokyonight"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitimoy&layout=compact&hide_border=true&theme=tokyonight"/>
+
+<br><br>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=nitimoy&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+<br><br>
+
+<div align="center">
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+**This is the engineer who turns ambitious ideas into products.**
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 </div>
